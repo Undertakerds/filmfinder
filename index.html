@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <script defer src="./script.js"></script>
+    <title>Async JS Films Search</title>
+</head>
+
+<body>
+    <header>
+        <h1>Film Finder</h1>
+        <p>Search for movies, series, or episodes in real-time!</p>
+    </header>
+
+    <main>
+        <form id="searchForm">
+            <label for="name">Enter film's title:</label>
+            <input type="text" name="name" id="name" placeholder="e.g., Inception">
+            <div class="radio-group">
+                <input type="radio" id="movie" name="movie-type" value="movie" checked>
+                <label for="movie">Movie</label>
+                <input type="radio" id="series" name="movie-type" value="series">
+                <label for="series">Series</label>
+                <input type="radio" id="episode" name="movie-type" value="episode">
+                <label for="episode">Episode</label>
+            </div>
+            <button id="submit" type="submit">Search</button>
+        </form>
+
+        <div id="response">
+            <ul id="paginated-list"></ul>
+            <nav id="pagination-container" class="pagination-container invisible">
+                <button id="first-page">Start</button>
+                <button id="previous-btn">Prev</button>
+                <div id="pagination-numbers">
+                    <div id="firstNumbers"></div>
+                    <div>
+                        <p id="otherNumbers" class="invisible"></p>
+                    </div>
+                    <div id="lastNumbers"></div>
+                </div>
+                <button id="next-btn">Next</button>
+                <button id="last-page">End</button>
+            </nav>
+        </div>
+    </main>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-inner" id="modalInner"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Film Finder. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
